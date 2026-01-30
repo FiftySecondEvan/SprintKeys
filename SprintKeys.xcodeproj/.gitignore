@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+
+# Xcode user data and build products
+DerivedData/
+build/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods / Carthage (if used)
+Pods/
+Carthage/
+
+# App/Extension compiled bundles (don’t commit build outputs)
+*.app
+*.appex
+*.dSYM
+
+# Large model files (keep GGUF out of git)
+*.gguf
+
+# Vendor build artifacts (static libs, intermediate builds)
+Vendor/llama.build/
+Vendor/llama.cpp/build/
+Vendor/llama.cpp/out/
+Vendor/llama.cpp/bin/
+Vendor/llama.cpp/.cache/
+
+# Optional: ignore non-essential folders from the vendor repo to keep your repo lighter
+Vendor/llama.cpp/.github/
+Vendor/llama.cpp/examples/
+Vendor/llama.cpp/tests/
+Vendor/llama.cpp/android/
+Vendor/llama.cpp/scripts/
+Vendor/llama.cpp/.vscode/
+Vendor/llama.cpp/.idea/
+
+# Node/npm artifacts (some third-party repos include web assets)
+node_modules/
+*.log

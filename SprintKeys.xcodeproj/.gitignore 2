@@ -1,0 +1,158 @@
+# Xcode
+#
+# Build artifacts
+build/
+Build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Xcode user data
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+*.xcactivitylog
+*.xccoverage
+*.moved-aside
+
+# Xcode workspace/IDE state
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Swift and SwiftPM
+.swiftpm/
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+*.podspec.json
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Accio dependency manager
+Dependencies/
+.accio/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+fastlane/readme.md
+
+# SPM Artifacts
+Artifacts/
+
+# Simulator devices
+Library/Developer/CoreSimulator/Devices/
+
+# Archives
+*.xcresult
+
+# SwiftData / SQLite temporary files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+
+# Node / Web
+node_modules/
+.npm/
+.pnpm-store/
+.pnp.cjs
+.pnp.loader.mjs
+.pnp.data.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+.browserslistrc
+.next/
+.nuxt/
+.dist/
+dist/
+.out/
+out/
+coverage/
+.svelte-kit/
+.vite/
+.DS_Store
+
+# Web build outputs that shouldn't be committed inside app bundles
+*.map
+
+# Ruby / Bundler
+.bundle/
+Gemfile.lock
+
+# Swift Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Firebase / GoogleService files (optional – comment out if you commit these)
+# GoogleService-Info.plist
+
+# Xcode scheme management
+xcshareddata/WorkspaceSettings.xcsettings
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Archives/backups
+*.bak
+*.orig
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Misc
+*.orig
+*.rej
+
+# Prevent committing app extension embedded web/python sample assets unintentionally
+RewriteKeyboardExtension.appex/**/node_modules/
+RewriteKeyboardExtension.appex/**/.venv/
+RewriteKeyboardExtension.appex/**/venv/
+RewriteKeyboardExtension.appex/**/.pytest_cache/
+RewriteKeyboardExtension.appex/**/.mypy_cache/
+RewriteKeyboardExtension.appex/**/.svelte-kit/
+RewriteKeyboardExtension.appex/**/.vite/
+RewriteKeyboardExtension.appex/**/dist/
+RewriteKeyboardExtension.appex/**/build/
